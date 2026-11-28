@@ -1,0 +1,12 @@
+target/
+*.class
+.idea/
+*.iml
+*.jar
+
+# React
+node_modules/
+build/
+dist/
+.env
+.DS_Store
